@@ -1,0 +1,31 @@
+PANCREATIC CANCER IMAGE ANALYSIS - TRAINING REPORT
+============================================================
+Training Date: 2025-10-31 21:23:10
+Dataset: /content/drive/MyDrive/DATASET
+
+MODELS TRAINED:
+  Enhanced_CNN:
+    - Accuracy: 0.8133
+    - AUC: 0.5000
+    - Training Time: 2.1 minutes
+
+  Enhanced_DenseNet:
+    - Accuracy: 0.9067
+    - AUC: 0.9795
+    - Training Time: 3.8 minutes
+
+  Enhanced_BiLSTM:
+    - Accuracy: 0.8000
+    - AUC: 0.4643
+    - Training Time: 6.9 minutes
+
+BEST MODEL: Enhanced_DenseNet
+  - Accuracy: 0.9067
+  - AUC: 0.9795
+
+FILES SAVED:
+  - Enhanced_CNN_colab.h5
+  - Enhanced_DenseNet_colab.h5
+  - Enhanced_BiLSTM_colab.h5
+  - pancreatic_cancer_results.json
+  - training_report.txt

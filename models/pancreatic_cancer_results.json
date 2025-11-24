@@ -1,0 +1,91 @@
+{
+  "training_results": {
+    "Enhanced_CNN": {
+      "accuracy": 0.8133333325386047,
+      "auc": 0.5,
+      "precision": 0.8133333325386047,
+      "recall": 1.0,
+      "loss": 3.0599470138549805,
+      "training_time": 125.111363
+    },
+    "Enhanced_DenseNet": {
+      "accuracy": 0.9066666960716248,
+      "auc": 0.9795081615447998,
+      "precision": 0.949999988079071,
+      "recall": 0.9344262480735779,
+      "loss": 6.567448139190674,
+      "training_time": 230.276061
+    },
+    "Enhanced_BiLSTM": {
+      "accuracy": 0.800000011920929,
+      "auc": 0.4642857015132904,
+      "precision": 0.8194444179534912,
+      "recall": 0.9672130942344666,
+      "loss": 2.5579802989959717,
+      "training_time": 415.634977
+    }
+  },
+  "detailed_evaluation": {
+    "Enhanced_CNN": {
+      "sensitivity": 1.0,
+      "specificity": 0.0,
+      "precision": 0.8133333333333334,
+      "f1_score": 0.8970588235294117,
+      "auc": 0.27283372365339575,
+      "confusion_matrix": [
+        [
+          0,
+          14
+        ],
+        [
+          0,
+          61
+        ]
+      ]
+    },
+    "Enhanced_DenseNet": {
+      "sensitivity": 0.9344262295081968,
+      "specificity": 0.7857142857142857,
+      "precision": 0.95,
+      "f1_score": 0.9421487603305784,
+      "auc": 0.9800936768149883,
+      "confusion_matrix": [
+        [
+          11,
+          3
+        ],
+        [
+          4,
+          57
+        ]
+      ]
+    },
+    "Enhanced_BiLSTM": {
+      "sensitivity": 0.9672131147540983,
+      "specificity": 0.07142857142857142,
+      "precision": 0.8194444444444444,
+      "f1_score": 0.8872180451127819,
+      "auc": 0.3618266978922716,
+      "confusion_matrix": [
+        [
+          1,
+          13
+        ],
+        [
+          2,
+          59
+        ]
+      ]
+    }
+  },
+  "training_info": {
+    "timestamp": "2025-10-31T21:23:10.070369",
+    "dataset_path": "/content/drive/MyDrive/DATASET",
+    "models_trained": [
+      "Enhanced_CNN",
+      "Enhanced_DenseNet",
+      "Enhanced_BiLSTM"
+    ],
+    "best_model": "Enhanced_DenseNet"
+  }
+}
